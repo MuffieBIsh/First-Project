@@ -1,0 +1,19 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.box{
+    width: 400px;
+    height: 400px;
+    background-color: black;
+    border-radius: 50%;
+    border: 2rem dashed blue;
+    transition: all .4s ease;
+}
+.box:hover{
+    background-color: white;
+    border-radius: 20%;
+    border: 2rem solid black;
+}
